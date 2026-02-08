@@ -1,1 +1,149 @@
+@font-face {
+  font-family: NorseBold;
+  src: url("./fonts/Norse-Bold.otf");
+}
 
+@font-face {
+  font-family: Roboto;
+  src: url("./fonts/Roboto.ttf");
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+section {
+  height: 100%;
+  width: 100%;
+}
+
+html {
+  font-family: Roboto, san-serif;
+}
+
+body {
+  display: flex;
+}
+
+input:invalid {
+  border-color: red;
+}
+
+input:valid {
+  border-color: blue;
+}
+
+input {
+  appearance: none;
+  border: 1px black solid;
+  border-radius: 0.2rem;
+  height: 1.8rem;
+  width: 18rem;
+  appearance: textfield;
+}
+
+img {
+  height: 7rem;
+}
+
+.banner {
+  background-image: url("./assets/background.jpg");
+  background-size: cover;
+  width: 70%;
+}
+
+.banner > div {
+  display: flex;
+  height: 8rem;
+  margin-top: 10rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  justify-content: center;
+  align-items: center;
+  font-family: NorseBold;
+  color: white;
+  gap: 0;
+  font-size: 2.5rem;
+}
+
+.details {
+  background-color: whitesmoke;
+  padding: 9% 0;
+}
+
+.details > h3,
+.details > h4,
+legend,
+form > div {
+  padding-left: 2.5rem;
+}
+
+.details > h3 {
+  padding-right: 10rem;
+  font-size: 1.2rem;
+}
+
+.details > h4 {
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  margin-bottom: 3rem;
+}
+
+form {
+  background-color: white;
+  padding-bottom: 0.5rem;
+  box-shadow: 0 2px 5px 0.5px rgba(0, 0, 0, 0.4);
+}
+
+legend {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  padding-top: 1.5rem;
+}
+
+.inputs {
+  font-size: 0.8rem;
+}
+
+.inputs > label {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  padding-bottom: 4px;
+}
+
+form > div > div {
+  display: flex;
+  gap: 4rem;
+  margin-bottom: 1rem;
+}
+
+button {
+  margin-top: 2rem;
+  border: none;
+  background-color: darkgreen;
+  color: white;
+  padding: 0.6rem 3.5rem;
+  border-radius: 0.4rem;
+  margin-left: 2.5rem;
+  font-size: 1rem;
+}
+
+button + p {
+  margin-left: 2.5rem;
+  margin-top: 1rem;
+}
+
+a {
+  color: darkgreen;
+  text-decoration: none;
+}
+
+input:focus {
+  border-color: 0.5px deepskyblue solid;
+  box-shadow: 0px 2px 3px 2px black;
+}

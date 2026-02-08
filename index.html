@@ -8,6 +8,76 @@
     <script src="./index.js" defer></script>
   </head>
   <body>
-    <h1>Test</h1>
+    <section class="banner">
+      <div>
+        <img src="./assets/odin-lined.png" alt="lined-odin" />
+        <h1>ODIN</h1>
+      </div>
+    </section>
+    <section class="details">
+      <h3>
+        This is not a real online service! You know you need something like this
+        in your life to help you realize your deepest dreams.
+      </h3>
+      <h3>Sign up <i>now</i> to get started</h3>
+      <h4>You <i>Know</i> you want to</h4>
+      <form action="#" action="get">
+        <legend>Let's do this!</legend>
+        <div>
+          <div>
+            <div class="inputs">
+              <label for="first-name">FIRST NAME</label>
+              <input type="text" name="first-name" id="first-name" required />
+            </div>
+            <div class="inputs">
+              <label for="last-name">LAST NAME</label>
+              <input type="text" name="last-name" id="last-name" required />
+            </div>
+          </div>
+          <div>
+            <div class="inputs">
+              <label for="email">EMAIL</label>
+              <input type="email" name="email" id="email" required />
+            </div>
+            <div class="inputs">
+              <label for="phone">PHONE NUMBER</label>
+              <input
+                type="number"
+                name="number"
+                id="phone"
+                min="1000000000"
+                max="9999999999"
+                title="Enter a valid phone number"
+                required
+              />
+            </div>
+          </div>
+          <div>
+            <div class="inputs">
+              <label for="password">PASSWORD</label>
+              <input
+                type="password"
+                name="password"
+                id="password"
+                pattern="^(?=.*?[0-9])(?=.*?[A-Za-z]).{8,32}$"
+                required
+              />
+            </div>
+            <div class="inputs">
+              <label for="confirm-password">CONFIRM PASSWORD</label>
+              <input
+                type="password"
+                name="confirm-password"
+                id="confirm-password"
+                pattern="^(?=.*?[0-9])(?=.*?[A-Za-z]).{8,32}$"
+                required
+              />
+            </div>
+          </div>
+        </div>
+      </form>
+      <button type="button">Create Account</button>
+      <p>Already have an account? <a href="#">Log in</a></p>
+    </section>
   </body>
 </html>
