@@ -51,9 +51,17 @@ img {
 }
 
 .banner {
+  display: flex;
+  flex-direction: column;
   background-image: url("./assets/background.jpg");
   background-size: cover;
   width: 70%;
+}
+
+.banner > p {
+  color: white;
+  font-size: 10px;
+  margin: auto auto 10px auto;
 }
 
 .banner > div {
